@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio | Israël</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body> 
+
+    <!-- En-tête du site -->
+    <header>
+    <nav>
+        <div class="logo">ISRAËL.</div>
+
+        <div class="menu">
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <button id="bouton-theme">changer le thème</button>
+
+</header>
+
+    <!-- Contenu principal -->
+    <main>
+
+        <!-- Accueil -->
+        <section id="accueil" class="hero">
+
+    <div class="hero-texte">
+
+        <p class="intro">BIENVENUE DANS MON UNIVERS</p>
+
+<h1 id="titre-principal">Bonjour, je suis Israël</h1>   
+
+ <h2>Étudiant en développement d'applications</h2>
+
+        <p>
+            Je découvre et construis des applications et des sites web.
+            Passionné par le développement web, je développe mes compétences
+            en HTML, CSS et JavaScript pour créer des expériences modernes.
+        </p>
+
+        <p id="horloge"></p> 
+        <P id="date-du-jour"></P>
+        
+        <div class="hero-boutons">
+            <button id="bouton-projets" class="bouton">Voir mes projets</a>
+
+            <a href="#contact" class="bouton secondaire">Me contacter</a>
+        </div>
+
+    </div>
+
+</section> 
+
+        <!-- À propos -->
+        <section id="apropos" class="section-animation">
+
+            <h2>À propos de moi</h2>
+
+            <p>
+                Je suis un jeune développeur en formation.
+                J'apprends à créer des sites web modernes
+                et à développer mes compétences en programmation.
+            </p>
+
+        </section>
+
+        <!-- Compétences -->
+        <section id="competences" class="section-animation">
+
+    <h2>Mes compétences</h2>
+
+    <p class="description-competences">
+        Les technologies que j'apprends et que j'utilise
+        pour créer des projets web.
+    </p>
+
+    <div class="grille-competences">
+
+        <div class="carte-competence">
+            <h3>HTML</h3>
+            <p>
+                Je sais structurer une page web avec des titres,
+                paragraphes, liens, sections et formulaires.
+            </p>
+        </div>
+
+        <div class="carte-competence">
+            <h3>CSS</h3>
+            <p>
+                Je découvre la mise en forme, les couleurs,
+                les espacements, Flexbox et Grid.
+            </p>
+        </div>
+
+        <div class="carte-competence">
+            <h3>JavaScript</h3>
+            <p>
+                Je me prépare à apprendre la programmation
+                et à rendre mes sites interactifs.
+            </p>
+        </div>
+
+        <div class="carte-competence">
+            <h3>Git & GitHub</h3>
+            <p>
+                Je découvre les outils permettant de sauvegarder
+                et de suivre l'évolution de mes projets.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- Projets -->
+        <section id="projets">
+
+    <h2>Mes projets</h2>
+
+    <p class="description-projets">
+        Découvrez les projets que je réalise pour développer mes compétences.
+    </p>
+
+    <div class="grille-projets">
+
+        <div class="carte-projet">
+
+            <span class="numero-projet">PROJET 01</span>
+
+            <h3>Mon Portfolio</h3>
+
+            <p>
+                Un site personnel pour présenter mon profil,
+                mes compétences et mes réalisations.
+            </p>
+
+            <div class="technologies">
+                <span>HTML</span>
+                <span>CSS</span>
+            </div>
+
+            <a href="#" class="lien-projet">Découvrir le projet →</a>
+
+        </div>
+
+        <div class="carte-projet">
+
+            <span class="numero-projet">PROJET 02</span>
+
+            <h3>Clone Netflix</h3>
+
+            <p>
+                Une reproduction de l'interface d'une plateforme
+                de streaming pour pratiquer le développement web.
+            </p>
+
+            <div class="technologies">
+                <span>HTML</span>
+                <span>CSS</span>
+            </div>
+
+            <a href="#" class="lien-projet">Découvrir le projet →</a>
+
+        </div>
+
+        <div class="carte-projet">
+
+            <span class="numero-projet">PROJET 03</span>
+
+            <h3>Landing Page</h3>
+
+            <p>
+                Une page web moderne conçue pour présenter
+                un produit ou un service.
+            </p>
+
+            <div class="technologies">
+                <span>HTML</span>
+                <span>CSS</span>
+            </div>
+
+            <a href="#" class="lien-projet">Découvrir le projet →</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- Contact -->
+        <section id="contact">
+
+    <h2>Me contacter</h2>
+
+    <p class="description-contact">
+        Vous avez un projet ou souhaitez échanger avec moi ?
+        N'hésitez pas à me contacter.
+    </p>
+
+    <form class="form-contact" id="form-contact">
+
+        <div class="champ-formulaire">
+            <label for="nom">Votre nom</label>
+            <input type="text" id="nom" placeholder="Entrez votre nom" required>
+        </div>
+
+        <div class="champ-formulaire">
+            <label for="email">Votre adresse email</label>
+            <input type="email" id="email" placeholder="Entrez votre email" required>
+        </div>
+
+        <div class="champ-formulaire">
+            <label for="message">Votre message</label>
+            <textarea id="message" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+        </div>
+
+        <button type="submit" class="bouton-contact">
+            Envoyer le message
+        </button>
+
+        <p id="confirmation-message"></p>
+    </form>
+
+</section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+
+    <div class="footer-contenu">
+
+        <h3>ISRAËL.</h3>
+
+        <p>
+            Étudiant en développement d'applications.
+            Je construis mes compétences, projet après projet.
+        </p>
+
+        <div class="footer-liens">
+            <a href="#accueil">Accueil</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Israël — Mon Portfolio. Tous droits réservés.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,460 @@
+:root {
+    --couleur-fond: #0b1120;
+    --couleur-carte: #111827;
+    --couleur-texte: #f1f5f9;
+    --couleur-accent: #00e5ff;
+}
+
+body.theme-clair {
+    --couleur-fond: #f1f5f9;
+    --couleur-carte: #ffffff;
+    --couleur-texte: #1e293b;
+    --couleur-accent: #0891b2;
+}
+
+/* =========================
+   1. STYLES GENERAUX
+========================= */
+
+body {
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* =========================
+   2. NAVIGATION
+========================= */
+
+header {
+    background-color: #020617;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #38bdf8;
+}
+
+/* =========================
+   3. TITRES
+========================= */
+
+h1 {
+    color: #38bdf8;
+    font-size: 40px;
+    text-align: center;
+    animation: apparition 1s ease;
+}
+
+h2 {
+    color: #e2e8f0;
+    font-size: 28px;
+}
+
+/* =========================
+   4. SECTIONS
+========================= */
+
+section {
+    background-color: #1e293b;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 30px;
+}
+
+/* =========================
+   5. PROJETS
+========================= */
+
+.grille-projets {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.carte-projet {
+    background-color: var(--couleur-carte);
+    padding: 25px;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.carte-projet:hover {
+    transform: translateY(-8px);
+}
+
+/* =========================
+   6. ANIMATION
+========================= */
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   7. RESPONSIVE
+========================= */
+
+/* =========================
+   SECTION ACCUEIL
+========================= */
+
+.hero {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-texte {
+    max-width: 750px;
+}
+
+.intro {
+    color: #38bdf8;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    text-align: left;
+    font-size: 55px;
+}
+
+.hero h2 {
+    color: #38bdf8;
+}
+
+.hero-boutons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.bouton {
+    background-color: #38bdf8;
+    color: #020617;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.bouton:hover {
+    transform: translateY(-3px);
+    background-color: #7dd3fc;
+}
+
+.bouton.secondaire {
+    background-color: transparent;
+    color: white;
+    border: 1px solid #38bdf8;
+}
+
+@media screen and (max-width: 768px) {
+
+    .hero h1 {
+    font-size: 35px;
+}
+
+.hero {
+    min-height: auto;
+}
+
+    .grille-competences {
+    grid-template-columns: 1fr;
+}
+
+    .grille-projets {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 20px;
+    }
+}
+
+/* =========================
+   PROJETS - DESIGN
+========================= */
+
+.description-projets {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+.numero-projet {
+    color: #38bdf8;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.carte-projet h3 {
+    font-size: 22px;
+    color: white;
+}
+
+.carte-projet p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+.technologies {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.technologies span {
+    background-color: #0f172a;
+    color: #38bdf8;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.lien-projet {
+    display: inline-block;
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.lien-projet:hover {
+    color: white;
+}
+
+/* =========================
+   COMPETENCES
+========================= */
+
+.description-competences {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+.grille-competences {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.carte-competence {
+    background-color: #334155;
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 4px solid #38bdf8;
+    transition: 0.3s;
+}
+
+.carte-competence h3 {
+    color: #38bdf8;
+}
+
+.carte-competence p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+.carte-competence:hover {
+    transform: translateY(-5px);
+}
+
+/* =========================
+   FORMULAIRE CONTACT
+========================= */
+
+.description-contact {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+.form-contact {
+    max-width: 600px;
+}
+
+.champ-formulaire {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.champ-formulaire label {
+    margin-bottom: 10px;
+    color: #e2e8f0;
+    font-weight: bold;
+}
+
+.champ-formulaire input,
+.champ-formulaire textarea {
+    background-color: #0f172a;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 14px;
+    color: white;
+    font-family: Arial, sans-serif;
+    outline: none;
+}
+
+.champ-formulaire input:focus,
+.champ-formulaire textarea:focus {
+    border-color: #38bdf8;
+}
+
+.champ-formulaire textarea {
+    resize: vertical;
+}
+
+.bouton-contact {
+    background-color: #38bdf8;
+    color: #020617;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.bouton-contact:hover {
+    background-color: #7dd3fc;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background-color: #020617;
+    margin: 0;
+    border-radius: 0;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-contenu h3 {
+    color: #38bdf8;
+    font-size: 25px;
+}
+
+.footer-contenu p {
+    color: #94a3b8;
+    line-height: 1.7;
+}
+
+.footer-liens {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.footer-liens a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-liens a:hover {
+    color: #38bdf8;
+}
+
+.copyright {
+    border-top: 1px solid #1e293b;
+    padding-top: 20px;
+    font-size: 14px;
+}
+
+#bouton-theme {
+    background-color: #00e5ff;
+    color: #0b1120;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Animation d'apparition des sections */
+
+.section-animation {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.section-animation.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Design de l'horloge */
+
+#horloge {
+    font-size: 42px;
+    font-weight: bold;
+    color: var(--couleur-accent);
+    letter-spacing: 3px;
+    margin-bottom: 5px;
+}
+
+#date-du-jour {
+    font-size: 16px;
+    color: var(--couleur-texte);
+    opacity: 0.8;
+    margin-top: 0;
+}
