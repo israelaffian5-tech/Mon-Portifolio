@@ -3,265 +3,167 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Portfolio | Israël</title>
-
+    <meta name="description" content="Découvrez le portfolio d'Israël Affian, étudiant en développement d'applications : compétences, projets et contact.">
+    <meta name="theme-color" content="#0b1120">
+    <title>Israël Affian — Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body> 
+<body>
 
-    <!-- En-tête du site -->
     <header>
-    <nav>
-        <div class="logo">ISRAËL.</div>
+        <nav class="navbar" aria-label="Navigation principale">
+            <a class="logo" href="#accueil" aria-label="Israël, accueil">Israël<span>.</span></a>
 
-        <div class="menu">
-            <a href="#accueil">Accueil</a>
-            <a href="#apropos">À propos</a>
-            <a href="#competences">Compétences</a>
-            <a href="#projets">Projets</a>
-            <a href="#contact">Contact</a>
-        </div>
-    </nav>
+            <div class="menu">
+                <a href="#accueil" class="active">Accueil</a>
+                <a href="#apropos">À propos</a>
+                <a href="#competences">Compétences</a>
+                <a href="#projets">Projets</a>
+                <a href="#contact">Contact</a>
+            </div>
 
-    <button id="bouton-theme">changer le thème</button>
+            <button id="bouton-theme" type="button" aria-pressed="false">☀️ Thème clair</button>
+        </nav>
+    </header>
 
-</header>
-
-    <!-- Contenu principal -->
     <main>
-
-        <!-- Accueil -->
         <section id="accueil" class="hero">
-
-    <div class="hero-texte">
-
-        <p class="intro">BIENVENUE DANS MON UNIVERS</p>
-
-<h1 id="titre-principal">Bonjour, je suis Israël</h1>   
-
- <h2>Étudiant en développement d'applications</h2>
-
-        <p>
-            Je découvre et construis des applications et des sites web.
-            Passionné par le développement web, je développe mes compétences
-            en HTML, CSS et JavaScript pour créer des expériences modernes.
-        </p>
-
-        <p id="horloge"></p> 
-        <P id="date-du-jour"></P>
-        
-        <div class="hero-boutons">
-            <button id="bouton-projets" class="bouton">Voir mes projets</a>
-
-            <a href="#contact" class="bouton secondaire">Me contacter</a>
-        </div>
-
-    </div>
-
-</section> 
-
-        <!-- À propos -->
-        <section id="apropos" class="section-animation">
-
-            <h2>À propos de moi</h2>
-
-            <p>
-                Je suis un jeune développeur en formation.
-                J'apprends à créer des sites web modernes
-                et à développer mes compétences en programmation.
-            </p>
-
+            <div class="hero-text">
+                <p class="intro">Bienvenue dans mon univers</p>
+                <h1 id="titre-principal">
+                    Bonjour, moi c'est <span class="nom-highlight">Israël Affian</span>,<br>
+                    étudiant en développement d'applications.
+                </h1>
+                <p>
+                    Passionné par le développement web, j'apprends à concevoir
+                    et à créer des sites web modernes, interactifs et accessibles.
+                    Chaque projet est pour moi une occasion d'apprendre,
+                    d'explorer de nouvelles technologies et de transformer
+                    mes idées en réalité.
+                </p>
+                <p id="horloge" aria-label="Heure actuelle"></p>
+                <p id="date-du-jour"></p>
+                <div class="hero-boutons">
+                    <a href="#projets" class="bouton">Voir mes projets</a>
+                    <a href="#contact" class="bouton secondaire">Me contacter</a>
+                </div>
+            </div>
         </section>
 
-        <!-- Compétences -->
+        <section id="apropos" class="section-animation">
+            <h2>À propos de moi</h2>
+            <p>
+                Je m'appelle Israël Affian, étudiant en deuxième année
+                de BTS Développement d'applications.
+            </p>
+            <p>
+                Passionné par l'informatique et le développement web,
+                je découvre chaque jour de nouvelles technologies et
+                j'apprends à concevoir des sites web modernes,
+                interactifs et accessibles.
+            </p>
+            <p>
+                Mon objectif est de devenir un développeur compétent,
+                capable de concevoir des solutions numériques utiles,
+                créatives et adaptées aux besoins des utilisateurs.
+            </p>
+        </section>
+
         <section id="competences" class="section-animation">
-
-    <h2>Mes compétences</h2>
-
-    <p class="description-competences">
-        Les technologies que j'apprends et que j'utilise
-        pour créer des projets web.
-    </p>
-
-    <div class="grille-competences">
-
-        <div class="carte-competence">
-            <h3>HTML</h3>
-            <p>
-                Je sais structurer une page web avec des titres,
-                paragraphes, liens, sections et formulaires.
+            <h2>Mes compétences</h2>
+            <p class="description-competences">
+                Les technologies que j'apprends et que j'utilise
+                pour créer des projets web.
             </p>
-        </div>
-
-        <div class="carte-competence">
-            <h3>CSS</h3>
-            <p>
-                Je découvre la mise en forme, les couleurs,
-                les espacements, Flexbox et Grid.
-            </p>
-        </div>
-
-        <div class="carte-competence">
-            <h3>JavaScript</h3>
-            <p>
-                Je me prépare à apprendre la programmation
-                et à rendre mes sites interactifs.
-            </p>
-        </div>
-
-        <div class="carte-competence">
-            <h3>Git & GitHub</h3>
-            <p>
-                Je découvre les outils permettant de sauvegarder
-                et de suivre l'évolution de mes projets.
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
-        <!-- Projets -->
-        <section id="projets">
-
-    <h2>Mes projets</h2>
-
-    <p class="description-projets">
-        Découvrez les projets que je réalise pour développer mes compétences.
-    </p>
-
-    <div class="grille-projets">
-
-        <div class="carte-projet">
-
-            <span class="numero-projet">PROJET 01</span>
-
-            <h3>Mon Portfolio</h3>
-
-            <p>
-                Un site personnel pour présenter mon profil,
-                mes compétences et mes réalisations.
-            </p>
-
-            <div class="technologies">
-                <span>HTML</span>
-                <span>CSS</span>
+            <div class="grille-competences">
+                <article class="carte-competence">
+                    <h3>HTML</h3>
+                    <p>Je sais structurer une page web avec des titres, paragraphes, liens, sections et formulaires.</p>
+                </article>
+                <article class="carte-competence">
+                    <h3>CSS</h3>
+                    <p>Je découvre la mise en forme, les couleurs, les espacements, Flexbox et Grid.</p>
+                </article>
+                <article class="carte-competence">
+                    <h3>JavaScript</h3>
+                    <p>J'apprends à programmer et à rendre mes sites web interactifs.</p>
+                </article>
+                <article class="carte-competence">
+                    <h3>Git &amp; GitHub</h3>
+                    <p>Je découvre les outils permettant de sauvegarder et de suivre l'évolution de mes projets.</p>
+                </article>
             </div>
+        </section>
 
-            <a href="#" class="lien-projet">Découvrir le projet →</a>
-
-        </div>
-
-        <div class="carte-projet">
-
-            <span class="numero-projet">PROJET 02</span>
-
-            <h3>Clone Netflix</h3>
-
-            <p>
-                Une reproduction de l'interface d'une plateforme
-                de streaming pour pratiquer le développement web.
+        <section id="projets" class="section-animation">
+            <h2>Mes projets</h2>
+            <p class="description-projets">
+                Découvrez les projets que je réalise pour développer mes compétences.
             </p>
-
-            <div class="technologies">
-                <span>HTML</span>
-                <span>CSS</span>
+            <div class="grille-projets">
+                <article class="carte-projet">
+                    <span class="numero-projet">PROJET 01</span>
+                    <h3>Mon Portfolio</h3>
+                    <p>Un site personnel pour présenter mon profil, mes compétences et mes réalisations.</p>
+                    <div class="technologies"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <span class="lien-projet">Projet en cours</span>
+                </article>
+                <article class="carte-projet">
+                    <span class="numero-projet">PROJET 02</span>
+                    <h3>Clone Netflix</h3>
+                    <p>Une reproduction de l'interface d'une plateforme de streaming pour pratiquer le développement web.</p>
+                    <div class="technologies"><span>HTML</span><span>CSS</span></div>
+                    <span class="lien-projet">Projet en cours</span>
+                </article>
+                <article class="carte-projet">
+                    <span class="numero-projet">PROJET 03</span>
+                    <h3>Landing Page</h3>
+                    <p>Une page web moderne conçue pour présenter un produit ou un service.</p>
+                    <div class="technologies"><span>HTML</span><span>CSS</span></div>
+                    <span class="lien-projet">Projet en cours</span>
+                </article>
             </div>
+        </section>
 
-            <a href="#" class="lien-projet">Découvrir le projet →</a>
-
-        </div>
-
-        <div class="carte-projet">
-
-            <span class="numero-projet">PROJET 03</span>
-
-            <h3>Landing Page</h3>
-
-            <p>
-                Une page web moderne conçue pour présenter
-                un produit ou un service.
+        <section id="contact" class="section-animation">
+            <h2>Me contacter</h2>
+            <p class="description-contact">
+                Vous avez un projet ou souhaitez échanger avec moi ?
+                N'hésitez pas à me contacter.
             </p>
-
-            <div class="technologies">
-                <span>HTML</span>
-                <span>CSS</span>
-            </div>
-
-            <a href="#" class="lien-projet">Découvrir le projet →</a>
-
-        </div>
-
-    </div>
-
-</section>
-
-        <!-- Contact -->
-        <section id="contact">
-
-    <h2>Me contacter</h2>
-
-    <p class="description-contact">
-        Vous avez un projet ou souhaitez échanger avec moi ?
-        N'hésitez pas à me contacter.
-    </p>
-
-    <form class="form-contact" id="form-contact">
-
-        <div class="champ-formulaire">
-            <label for="nom">Votre nom</label>
-            <input type="text" id="nom" placeholder="Entrez votre nom" required>
-        </div>
-
-        <div class="champ-formulaire">
-            <label for="email">Votre adresse email</label>
-            <input type="email" id="email" placeholder="Entrez votre email" required>
-        </div>
-
-        <div class="champ-formulaire">
-            <label for="message">Votre message</label>
-            <textarea id="message" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
-        </div>
-
-        <button type="submit" class="bouton-contact">
-            Envoyer le message
-        </button>
-
-        <p id="confirmation-message"></p>
-    </form>
-
-</section>
-
+            <form class="form-contact" id="form-contact">
+                <div class="champ-formulaire">
+                    <label for="nom">Votre nom</label>
+                    <input type="text" id="nom" name="nom" autocomplete="name" placeholder="Entrez votre nom" required>
+                </div>
+                <div class="champ-formulaire">
+                    <label for="email">Votre adresse email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" placeholder="Entrez votre email" required>
+                </div>
+                <div class="champ-formulaire">
+                    <label for="message">Votre message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+                </div>
+                <button type="submit" class="bouton-contact">Envoyer le message</button>
+                <p id="confirmation-message" role="status" aria-live="polite"></p>
+            </form>
+        </section>
     </main>
 
-    <!-- Pied de page -->
     <footer class="footer">
-
-    <div class="footer-contenu">
-
-        <h3>ISRAËL.</h3>
-
-        <p>
-            Étudiant en développement d'applications.
-            Je construis mes compétences, projet après projet.
-        </p>
-
-        <div class="footer-liens">
-            <a href="#accueil">Accueil</a>
-            <a href="#projets">Projets</a>
-            <a href="#contact">Contact</a>
+        <div class="footer-contenu">
+            <h3>ISRAËL.</h3>
+            <p>Étudiant en développement d'applications.<br>Je construis mes compétences, projet après projet.</p>
+            <nav class="footer-liens" aria-label="Navigation de pied de page">
+                <a href="#accueil">Accueil</a>
+                <a href="#projets">Projets</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <p class="copyright">© <span id="annee-courante">2026</span> Israël — Mon Portfolio. Tous droits réservés.</p>
         </div>
+    </footer>
 
-        <p class="copyright">
-            © 2026 Israël — Mon Portfolio. Tous droits réservés.
-        </p>
-
-    </div>
-
-</footer>
-
-<script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
