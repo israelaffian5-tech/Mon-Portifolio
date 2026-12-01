@@ -3,6 +3,7 @@
 const boutonTheme = document.getElementById("bouton-theme");
 const formulaire = document.getElementById("form-contact");
 const messageConfirmation = document.getElementById("confirmation-message");
+const lienEmail = document.getElementById("lien-email");
 
 function appliquerTheme(themeClair) {
     document.body.classList.toggle("theme-clair", themeClair);
@@ -49,8 +50,21 @@ document.getElementById("annee-courante").textContent = new Date().getFullYear()
 
 formulaire.addEventListener("submit", function (event) {
     event.preventDefault();
+
+    const nom = document.getElementById("nom").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+    const sujet = encodeURIComponent("Message depuis le portfolio");
+    const corps = encodeURIComponent(
+        `Nom : ${nom}\nAdresse e-mail : ${email}\n\nMessage :\n${message}`
+    );
+
+    lienEmail.href =
+        `mailto:israelaffian5@gmail.com?subject=${sujet}&body=${corps}`;
+    lienEmail.hidden = false;
     messageConfirmation.textContent =
-        "Votre message n'a pas été envoyé : ce formulaire n'est pas encore relié à un service d'envoi.";
+        "Votre application e-mail va s'ouvrir avec le message prérempli. Vérifiez-le, puis appuyez sur Envoyer.";
+    lienEmail.click();
 });
 
 const sectionsAnimees = document.querySelectorAll(".section-animation");
