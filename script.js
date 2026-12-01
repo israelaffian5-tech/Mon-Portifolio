@@ -4,6 +4,13 @@ const boutonTheme = document.getElementById("bouton-theme");
 const formulaire = document.getElementById("form-contact");
 const messageConfirmation = document.getElementById("confirmation-message");
 const lienEmail = document.getElementById("lien-email");
+const boutonEnvoi = formulaire.querySelector('button[type="submit"]');
+const frameReponse = document.getElementById("contact-result-frame");
+const adresseBackend =
+    "https://script.google.com/macros/s/AKfycbx3QMlOnupzTHp5Pk4eikkiHjmsqzWTcb47aqvjNkdIUBdCDkywD9scgHu7vyiNfxWWoQ/exec";
+const libelleBoutonEnvoi = boutonEnvoi.textContent;
+let delaiEnvoi;
+let envoiEnCours = false;
 
 function appliquerTheme(themeClair) {
     document.body.classList.toggle("theme-clair", themeClair);
@@ -48,8 +55,43 @@ window.setInterval(afficherHeure, 1000);
 
 document.getElementById("annee-courante").textContent = new Date().getFullYear();
 
+window.addEventListener("message", function (event) {
+    const origineGoogle =
+        event.origin === "https://script.google.com" ||
+        event.origin.endsWith(".googleusercontent.com");
+
+    if (
+        event.source !== frameReponse.contentWindow ||
+        !origineGoogle ||
+        !event.data ||
+        event.data.type !== "portfolio-contact-result" ||
+        typeof event.data.success !== "boolean"
+    ) {
+        return;
+    }
+
+    window.clearTimeout(delaiEnvoi);
+    envoiEnCours = false;
+    boutonEnvoi.disabled = false;
+    boutonEnvoi.textContent = libelleBoutonEnvoi;
+
+    if (event.data.success) {
+        messageConfirmation.textContent = "Votre message a bien été envoyé. Merci !";
+        formulaire.reset();
+        lienEmail.hidden = true;
+    } else {
+        messageConfirmation.textContent =
+            "Le message n’a pas pu être envoyé. Vérifiez vos informations et réessayez.";
+        lienEmail.hidden = false;
+    }
+});
+
 formulaire.addEventListener("submit", function (event) {
     event.preventDefault();
+
+    if (envoiEnCours) {
+        return;
+    }
 
     const nom = document.getElementById("nom").value.trim();
     const email = document.getElementById("email").value.trim();
@@ -61,10 +103,25 @@ formulaire.addEventListener("submit", function (event) {
 
     lienEmail.href =
         `mailto:israelaffian5@gmail.com?subject=${sujet}&body=${corps}`;
-    lienEmail.hidden = false;
-    messageConfirmation.textContent =
-        "Votre application e-mail va s'ouvrir avec le message prérempli. Vérifiez-le, puis appuyez sur Envoyer.";
-    lienEmail.click();
+    lienEmail.hidden = true;
+    envoiEnCours = true;
+    boutonEnvoi.disabled = true;
+    boutonEnvoi.textContent = "Envoi en cours…";
+    messageConfirmation.textContent = "Envoi de votre message…";
+    formulaire.action = adresseBackend;
+    formulaire.method = "post";
+    formulaire.target = frameReponse.name;
+
+    delaiEnvoi = window.setTimeout(function () {
+        envoiEnCours = false;
+        boutonEnvoi.disabled = false;
+        boutonEnvoi.textContent = libelleBoutonEnvoi;
+        messageConfirmation.textContent =
+            "L’envoi n’a pas pu être confirmé. Réessayez ou utilisez le lien e-mail ci-dessous.";
+        lienEmail.hidden = false;
+    }, 20000);
+
+    formulaire.submit();
 });
 
 const sectionsAnimees = document.querySelectorAll(".section-animation");

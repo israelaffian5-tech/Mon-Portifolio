@@ -132,24 +132,32 @@
                 Vous avez un projet ou souhaitez échanger avec moi ?
                 N'hésitez pas à me contacter.
             </p>
+            <p class="description-contact">
+                Vos coordonnées et votre message seront transmis à Google Apps Script pour vous répondre par e-mail.
+            </p>
             <form class="form-contact" id="form-contact">
                 <div class="champ-formulaire">
                     <label for="nom">Votre nom</label>
-                    <input type="text" id="nom" name="nom" autocomplete="name" placeholder="Entrez votre nom" required>
+                    <input type="text" id="nom" name="nom" maxlength="100" autocomplete="name" placeholder="Entrez votre nom" required>
                 </div>
                 <div class="champ-formulaire">
                     <label for="email">Votre adresse email</label>
-                    <input type="email" id="email" name="email" autocomplete="email" placeholder="Entrez votre email" required>
+                    <input type="email" id="email" name="email" maxlength="254" autocomplete="email" placeholder="Entrez votre email" required>
                 </div>
                 <div class="champ-formulaire">
                     <label for="message">Votre message</label>
-                    <textarea id="message" name="message" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+                    <textarea id="message" name="message" maxlength="5000" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+                </div>
+                <div class="champ-piege" aria-hidden="true">
+                    <label for="website">Ne pas remplir ce champ</label>
+                    <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
                 </div>
                 <button type="submit" class="bouton-contact">Envoyer le message</button>
                 <p id="confirmation-message" role="status" aria-live="polite"></p>
                 <a id="lien-email" class="bouton secondaire" href="mailto:israelaffian5@gmail.com" hidden>
                     Ouvrir votre application e-mail
                 </a>
+                <iframe id="contact-result-frame" name="contact-result-frame" title="Résultat de l’envoi du formulaire" hidden></iframe>
             </form>
         </section>
     </main>
