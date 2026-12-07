@@ -310,6 +310,10 @@ section h2 {
     font-weight: 700;
 }
 
+a.lien-projet {
+    text-decoration: none;
+}
+
 .form-contact {
     max-width: 680px;
 }
