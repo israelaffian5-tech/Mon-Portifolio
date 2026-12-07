@@ -261,6 +261,11 @@ section h2 {
     transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
+a.carte-projet {
+    display: block;
+    text-decoration: none;
+}
+
 .carte-competence:hover,
 .carte-projet:hover {
     transform: translateY(-4px);
@@ -308,6 +313,7 @@ section h2 {
     color: var(--couleur-accent);
     font-size: 0.9rem;
     font-weight: 700;
+    text-decoration: none;
 }
 
 a.lien-projet {
